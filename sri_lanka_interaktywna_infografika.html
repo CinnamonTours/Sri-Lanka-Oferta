@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka: Wyspa Boskich Cudów i Dzikiej Natury</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            950: '#011c16',
+                            900: '#022c22',
+                            850: '#043e33',
+                            800: '#064e3b',
+                            700: '#0f766e',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#d4af37',
+                            600: '#b8860b',
+                        },
+                        sand: {
+                            50: '#fdfbf7',
+                            100: '#f5f2eb',
+                            200: '#e6dfd3',
+                            300: '#dbd1be',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #022c22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 4px;
+        }
+        .text-glow {
+            text-shadow: 0 2px 10px rgba(212, 175, 55, 0.3);
+        }
+        .card-scale {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-scale:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(2, 44, 34, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-sand-50 text-emerald-900 font-sans antialiased overflow-x-hidden">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-emerald-900/95 backdrop-blur-md text-white border-b border-gold-500/20 py-4 px-6 md:px-12 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <span class="text-gold-500 text-2xl"><i class="fa-solid fa-compass"></i></span>
+                <span class="font-serif font-bold text-lg md:text-xl tracking-wide">CUDA <span class="text-gold-500">CEJLONU</span></span>
+            </div>
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex space-x-6 font-medium text-xs tracking-wider uppercase">
+                <a href="#metrics" class="hover:text-gold-500 transition">W Liczbach</a>
+                <a href="#culture" class="hover:text-gold-500 transition">Flaga i Języki</a>
+                <a href="#religions" class="hover:text-gold-500 transition">Religie</a>
+                <a href="#diversity" class="hover:text-gold-500 transition">Natura</a>
+                <a href="#unesco" class="hover:text-gold-500 transition">Perły UNESCO</a>
+                <a href="#churches" class="hover:text-gold-500 transition">Sanktuaria</a>
+                <a href="#itinerary" class="hover:text-gold-500 transition">Plan 10-dniowy</a>
+            </div>
+            <a href="#itinerary" class="bg-gold-500 hover:bg-gold-600 text-emerald-900 font-bold px-5 py-2 rounded-full text-xs uppercase tracking-wider transition shadow-md">
+                Zaplanuj Podróż
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative bg-emerald-900 text-white min-h-[90vh] flex items-center justify-center overflow-hidden py-16 px-6">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 opacity-40 mix-blend-overlay">
+            <img src="https://theportuguesetraveler.com/wp-content/uploads/2024/11/nine-arches-bridge-train-sri-lanka-53.jpg.webp" 
+                 class="w-full h-full object-cover" alt="Niebieski pociąg na Sri Lance">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-emerald-900 via-emerald-900/70 to-transparent"></div>
+        
+        <!-- Geometric Elements in Background -->
+        <div class="absolute top-10 right-10 w-96 h-96 border border-gold-500/10 rounded-full pointer-events-none"></div>
+        <div class="absolute -bottom-10 -left-10 w-[500px] h-[500px] border border-gold-500/5 rounded-full pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center space-y-8">
+            <div class="inline-flex items-center space-x-2 bg-gold-500/10 border border-gold-500/30 text-gold-400 px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold">
+                <i class="fa-solid fa-star"></i>
+                <span>Jedna podróż, nieskończone światy</span>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-bold leading-tight text-glow">
+                Sri Lanka <br><span class="text-gold-500 font-normal italic font-serif">Wyspa Boskich Cudów</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-sand-100 max-w-3xl mx-auto font-light leading-relaxed">
+                Odkryj kompaktowy raj, gdzie starożytne obiekty UNESCO, rezerwaty dzikich słoni, szmaragdowe góry herbaciane i historyczne kościoły łączą się w jedno.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-4">
+                <a href="#metrics" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-600 text-emerald-900 font-bold px-8 py-4 rounded-xl shadow-lg transition transform hover:-translate-y-0.5 text-center tracking-wider">
+                    ZOBACZ INFOGRAFIKĘ
+                </a>
+                <a href="#itinerary" class="w-full sm:w-auto border border-white/30 hover:bg-white/10 text-white font-bold px-8 py-4 rounded-xl transition text-center tracking-wider">
+                    PLAN 10-DNIOWY
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- THE ISLAND IN NUMBERS (DASHBOARD) -->
+    <section id="metrics" class="relative -mt-10 z-20 max-w-7xl mx-auto px-6 mb-20">
+        <div class="bg-white rounded-3xl shadow-xl border border-gold-500/20 p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12">
+            <!-- Metric 1 -->
+            <div class="flex flex-col items-center text-center p-4 border-b md:border-b-0 md:border-r border-sand-200 last:border-0">
+                <div class="w-16 h-16 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 text-3xl mb-4">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div class="font-serif text-5xl font-bold text-emerald-900 mb-1">8</div>
+                <div class="text-gold-600 font-bold uppercase text-xs tracking-wider mb-2">Pereł UNESCO</div>
+                <p class="text-sm text-emerald-800/80">Jedno z największych zagęszczeń Obiektów Światowego Dziedzictwa na świecie.</p>
+            </div>
+            <!-- Metric 2 -->
+            <div class="flex flex-col items-center text-center p-4 border-b md:border-b-0 md:border-r border-sand-200 last:border-0">
+                <div class="w-16 h-16 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 text-3xl mb-4">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                </div>
+                <div class="font-serif text-5xl font-bold text-emerald-900 mb-1">365<span class="text-gold-500 text-3xl font-sans">dni</span></div>
+                <div class="text-gold-600 font-bold uppercase text-xs tracking-wider mb-2">Słońca w Roku</div>
+                <p class="text-sm text-emerald-800/80">Dwa naprzemienne monsuny gwarantują słońce na co najmniej jednym wybrzeżu przez cały rok.</p>
+            </div>
+            <!-- Metric 3 -->
+            <div class="flex flex-col items-center text-center p-4 border-b md:border-b-0 md:border-r border-sand-200 last:border-0">
+                <div class="w-16 h-16 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 text-3xl mb-4">
+                    <i class="fa-solid fa-mountain-sun"></i>
+                </div>
+                <div class="font-serif text-5xl font-bold text-emerald-900 mb-1">4<span class="text-gold-500 text-3xl font-sans">h</span></div>
+                <div class="text-gold-600 font-bold uppercase text-xs tracking-wider mb-2">Z Wybrzeża w Góry</div>
+                <p class="text-sm text-emerald-800/80">Niezrównany kontrast geograficzny. Zmień ciepłe plaże na rześkie górskie powietrze w kilka godzin.</p>
+            </div>
+            <!-- Metric 4 -->
+            <div class="flex flex-col items-center text-center p-4 last:border-0">
+                <div class="w-16 h-16 rounded-full bg-gold-500/10 flex items-center justify-center text-gold-600 text-3xl mb-4">
+                    <i class="fa-solid fa-paw"></i>
+                </div>
+                <div class="font-serif text-5xl font-bold text-emerald-900 mb-1">26</div>
+                <div class="text-gold-600 font-bold uppercase text-xs tracking-wider mb-2">Parków Narodowych</div>
+                <p class="text-sm text-emerald-800/80">Prawdziwe sanktuarium dla wspaniałych stad dzikich słoni azjatyckich i nieuchwytnych lampartów.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RELIGIOUS HARMONY -->
+    <section id="religions" class="bg-sand-100 py-24 mb-28 border-y border-sand-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-gold-600 font-bold uppercase text-xs tracking-widest block">Duchowa Mozaika</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-emerald-900">Cztery Ścieżki, Jedna Wyspa</h2>
+                <div class="h-1 w-20 bg-gold-500 mx-auto rounded-full"></div>
+                <p class="text-emerald-800/80 leading-relaxed text-base">
+                    Sri Lanka to unikalny tygiel kulturowy, w którym na co dzień pokojowo przenikają się cztery z największych światowych religii, tworząc krajobraz pełen świątyń, meczetów, kościołów i buddyjskich stup.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Buddhism -->
+                <div class="bg-white border border-sand-200 rounded-3xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center card-scale">
+                    <div class="w-20 h-20 rounded-full bg-emerald-900 flex items-center justify-center text-gold-500 text-4xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-dharmachakra"></i>
+                    </div>
+                    <div class="font-serif text-4xl font-bold text-emerald-900 mb-1">70%</div>
+                    <h3 class="text-gold-600 font-bold uppercase text-sm tracking-wider mb-3">Buddyzm</h3>
+                    <p class="text-sm text-emerald-800/80 leading-relaxed">
+                        Główna filozofia życiowa wyspy, praktykowana głównie przez Syngalezów. Jej głębokie korzenie od ponad 2500 lat kształtują historię, kulturę i monumentalną architekturę (stupy) Sri Lanki.
+                    </p>
+                </div>
+
+                <!-- Hinduism -->
+                <div class="bg-white border border-sand-200 rounded-3xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center card-scale">
+                    <div class="w-20 h-20 rounded-full bg-emerald-900 flex items-center justify-center text-gold-500 text-4xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-om"></i>
+                    </div>
+                    <div class="font-serif text-4xl font-bold text-emerald-900 mb-1">12.6%</div>
+                    <h3 class="text-gold-600 font-bold uppercase text-sm tracking-wider mb-3">Hinduizm</h3>
+                    <p class="text-sm text-emerald-800/80 leading-relaxed">
+                        Obecny głównie na północy, wschodzie oraz na plantacjach herbaty. Rozpoznawalny dzięki wspaniałym, bogato rzeźbionym i niezwykle kolorowym świątyniom zwanym Kovil.
+                    </p>
+                </div>
+
+                <!-- Islam -->
+                <div class="bg-white border border-sand-200 rounded-3xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center card-scale">
+                    <div class="w-20 h-20 rounded-full bg-emerald-900 flex items-center justify-center text-gold-500 text-3xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <div class="font-serif text-4xl font-bold text-emerald-900 mb-1">9.7%</div>
+                    <h3 class="text-gold-600 font-bold uppercase text-sm tracking-wider mb-3">Islam</h3>
+                    <p class="text-sm text-emerald-800/80 leading-relaxed">
+                        Wyznawany przede wszystkim przez Lankijskich Maurów, potomków arabskich kupców. Meczety stanowią ważny element miejskiego krajobrazu, szczególnie na wybrzeżach.
+                    </p>
+                </div>
+
+                <!-- Christianity -->
+                <div class="bg-white border border-sand-200 rounded-3xl p-8 shadow-md hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center card-scale">
+                    <div class="w-20 h-20 rounded-full bg-emerald-900 flex items-center justify-center text-gold-500 text-4xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-cross"></i>
+                    </div>
+                    <div class="font-serif text-4xl font-bold text-emerald-900 mb-1">7.4%</div>
+                    <h3 class="text-gold-600 font-bold uppercase text-sm tracking-wider mb-3">Chrześcijaństwo</h3>
+                    <p class="text-sm text-emerald-800/80 leading-relaxed">
+                        Zdominowane przez katolicyzm. Pełni unikalną rolę pomostu społecznego, ponieważ jednoczy wiernych wywodzących się zarówno z grupy etnicznej Syngalezów, jak i Tamilów.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVERSITY AND NATURE -->
+    <section id="diversity" class="max-w-7xl mx-auto px-6 mb-28">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-gold-600 font-bold uppercase text-xs tracking-widest block">Harmonia Geograficzna</span>
+            <h2 class="font-serif text-4xl md:text-5xl font-bold">Dzika Natura i Kontrasty</h2>
+            <div class="h-1 w-20 bg-gold-500 mx-auto rounded-full"></div>
+            <p class="text-emerald-800/80 leading-relaxed text-base md:text-lg">
+                Miejsce, gdzie tropikalne ciepło złotych plaż płynnie przechodzi w mgliste, szmaragdowe wzgórza porośnięte słynną cejlońską herbatą.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-12">
+            <!-- Wild Nature (Left Column) -->
+            <div class="lg:col-span-5 bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between p-8 card-scale relative">
+                <div class="space-y-4">
+                    <span class="text-gold-600 text-3xl block"><i class="fa-solid fa-paw"></i></span>
+                    <h3 class="font-serif text-2xl font-bold">Zgromadzenie Gigantów</h3>
+                    <p class="text-sm leading-relaxed text-emerald-800/80">
+                        Zanurz się w fascynujący świat natury. Sri Lanka to dom dla niezliczonych stad wspaniałych słoni azjatyckich, z których wiele można obserwować w ich naturalnym środowisku. Prawdziwie etyczne safari.
+                    </p>
+                </div>
+                <div class="mt-8 rounded-2xl overflow-hidden h-48 border border-sand-200">
+                    <img src="https://images.squarespace-cdn.com/content/v1/5a4188e76f4ca304bb0e99ab/1553073969634-50BM22L43UHR5SBOM9PD/DSC05895.jpg" 
+                         class="w-full h-full object-cover" alt="Dzikie słonie na Sri Lance"
+                         onerror="this.src='https://placehold.co/600x400/022c22/ffffff?text=Dzikie+Słonie'">
+                </div>
+            </div>
+
+            <!-- Blue Train & Highlands (Right Column) -->
+            <div class="lg:col-span-7 bg-emerald-900 text-white rounded-3xl p-8 md:p-12 shadow-xl flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute -top-16 -right-16 w-48 h-48 bg-gold-500/10 rounded-full"></div>
+                
+                <div class="space-y-6 relative z-10">
+                    <div class="inline-flex items-center space-x-2 bg-gold-500/10 border border-gold-500/20 text-gold-400 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-train"></i>
+                        <span>Kultowa Trasa Kolejowa</span>
+                    </div>
+                    <h3 class="font-serif text-3xl md:text-4xl font-bold">Górskie Szlaki i Niebieskie Pociągi</h3>
+                    <p class="text-sand-100/90 leading-relaxed text-sm md:text-base">
+                        Wsiądź do legendarnego niebieskiego pociągu jadącego powoli po zboczach gór. Poczuj chłodne, eukaliptusowe powietrze, spoglądając na szmaragdowe plantacje herbaty.
+                    </p>
+                    <ul class="space-y-3 font-medium text-sm text-sand-100/90 pt-2">
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i>
+                            <span>Zapierająca dech w piersiach górska trasa z Kandy do Ella.</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i>
+                            <span>Nuwara Eliya – urokliwe miejsce zbudowane w stylu kolonialnej Anglii.</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Replaced the photo grid with the single Nine Arches bridge photo as requested -->
+                <div class="mt-8">
+                    <div class="h-48 md:h-56 rounded-xl overflow-hidden shadow-lg border border-gold-500/20">
+                        <img src="https://theportuguesetraveler.com/wp-content/uploads/2024/11/nine-arches-bridge-train-sri-lanka-53.jpg.webp" 
+                             class="w-full h-full object-cover" alt="Most Dziewięciu Łuków Ella"
+                             onerror="this.src='https://placehold.co/800x400/d4af37/022c22?text=Most+Dziewięciu+Łuków'">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Two More Wild Nature Facts Spotlight -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Fact 1: Blue Whale Kingdom -->
+            <div class="bg-gradient-to-br from-emerald-950 to-emerald-900 text-white p-8 rounded-3xl border border-gold-500/20 shadow-lg flex flex-col md:flex-row items-center gap-6">
+                <div class="text-gold-400 text-5xl flex-shrink-0">
+                    <i class="fa-solid fa-fish-fins"></i>
+                </div>
+                <div class="space-y-2">
+                    <h4 class="font-serif text-xl font-bold text-gold-400">Królestwo Płetwali Błękitnych</h4>
+                    <p class="text-xs text-sand-100/80 leading-relaxed">
+                        Zaledwie kilka mil od wybrzeża Mirissy znajduje się idealny rów oceaniczny do obserwacji największego ssaka Ziemi: majestatycznego Płetwala Błękitnego. Większość z nich przebywa tu przez cały rok.
+                    </p>
+                </div>
+            </div>
+            <!-- Fact 2: Ancient Gondwanaland Remnant -->
+            <div class="bg-gradient-to-br from-emerald-950 to-emerald-900 text-white p-8 rounded-3xl border border-gold-500/20 shadow-lg flex flex-col md:flex-row items-center gap-6">
+                <div class="text-gold-400 text-5xl flex-shrink-0">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div class="space-y-2">
+                    <h4 class="font-serif text-xl font-bold text-gold-400">Pozostałość Gondwany</h4>
+                    <p class="text-xs text-sand-100/80 leading-relaxed">
+                        Mgliste serce lasu deszczowego Sinharaja skrywa formy życia niezmienione od czasów rozpadu superkontynentu Gondwany. Jest domem dla 60% endemicznych drzew Sri Lanki.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 GEMS OF UNESCO -->
+    <section id="unesco" class="bg-emerald-900 text-white py-24 mb-28 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-gold-500 font-bold uppercase text-xs tracking-widest block">Zagęszczenie Światowego Dziedzictwa</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold">8 Cudów UNESCO Sri Lanki</h2>
+                <div class="h-1 w-20 bg-gold-500 mx-auto rounded-full"></div>
+                <p class="text-sand-100/80 leading-relaxed text-base">
+                    Odkryj osiem niezwykłych skarbów natury i starożytnych miejsc kultury, które chronią ponad 2500 lat ciągłej cywilizacji na wyspie.
+                </p>
+            </div>
+
+            <!-- 8 UNESCO Sites Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Site 1 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-fortress"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Lwia Skała Sigiriya</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Majestatyczna cytadela pałacowa zbudowana na szczycie stromej 200-metrowej kolumny skalnej wyrastającej z dżungli.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Pałac w Chmurach</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 2 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-vihara"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Święte Miasto Kandy</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Piękna górska stolica. Znajduje się tu świątynia ze złotym dachem, w której przechowywana jest Święta Relikwia Zęba Buddy.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Królewska Górska Stolica</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 3 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-gopuram"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <!-- Updated to Cave Temple of Dambulla as requested -->
+                        <h3 class="font-serif text-xl font-bold text-white">Świątynia w Skale w Dambulli</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Największy, najlepiej zachowany kompleks jaskiń z niesamowitymi malowidłami i posągami w Azji Południowej.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Klasztorne Arcydzieło</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 4 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-monument"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Stare Miasto Galle</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Oszałamiające XVII-wieczne kolonialne miasto nadmorskie, łączące architekturę europejską z południowoazjatyckimi tradycjami.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Kolonialny Bastion</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 5 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-dharmachakra"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Starożytne Anuradhapura</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Ruiny pierwszej wielkiej stolicy Sri Lanki z masywnymi ceglanymi stupami, które skalą dorównują piramidom w Egipcie.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Kolebka Duchowa</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 6 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-toran"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Kulturowe</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Ruiny Polonnaruwa</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Majestatyczna średniowieczna stolica z ogromnymi rzeźbami w kamieniu, ruinami pałaców i starożytnymi, sztucznymi jeziorami.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Średniowieczna Wspaniałość</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 7 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-leaf"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Naturalne</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Las Deszczowy Sinharaja</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Ostatni duży obszar pierwotnego tropikalnego lasu deszczowego na wyspie. Ponad 60% drzew jest tutaj endemicznych.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Dziewicza Dżungla</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+
+                <!-- Site 8 -->
+                <div class="bg-emerald-850 border border-gold-500/20 rounded-2xl p-6 flex flex-col justify-between hover:border-gold-500 transition duration-300">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <span class="text-gold-500 text-2xl"><i class="fa-solid fa-mountain"></i></span>
+                            <span class="bg-gold-500/10 text-gold-400 border border-gold-500/20 text-[10px] uppercase font-bold px-2 py-1 rounded">Naturalne</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white">Centralne Wyżyny</h3>
+                        <p class="text-xs text-sand-100/70 leading-relaxed">
+                            Równiny Hortona i góry w pobliżu Szczytu Adama. Mglisty ekosystem z unikalną florą.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 mt-4 text-[11px] text-gold-500 font-semibold flex items-center justify-between">
+                        <span>Mgliste Górskie Szczyty</span>
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SACRED PLACES OF CHRISTIANITY -->
+    <section id="churches" class="max-w-7xl mx-auto px-6 mb-28">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-gold-600 font-bold uppercase text-xs tracking-widest block">Wieki Żywej Wiary</span>
+            <h2 class="font-serif text-4xl md:text-5xl font-bold">Chrześcijańskie Sanktuaria i Dziedzictwo</h2>
+            <div class="h-1 w-20 bg-gold-500 mx-auto rounded-full"></div>
+            <p class="text-emerald-800/80 leading-relaxed text-base md:text-lg">
+                Odkryj głębokie duchowe korzenie wyryte w kamieniu majestatycznych katedr z epoki kolonialnej oraz ukochanych narodowych świątyń.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Church 1: Negombo -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/SL_Negombo_asv2020-01_img15_StMary_Church.jpg/250px-SL_Negombo_asv2020-01_img15_StMary_Church.jpg" 
+                         class="w-full h-full object-cover" alt="Kościół św. Marii Negombo"
+                         onerror="this.src='https://placehold.co/600x400/022c22/ffffff?text=Kościół+św.+Marii'">
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        "Mały Rzym"
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Kościół św. Marii</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Negombo, Prowincja Zachodnia</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Wspaniała neoklasyczna katedra słynąca z oszałamiających, kolorowych fresków na suficie, przedstawiających sceny z życia Chrystusa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Church 2: Madhu -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100 bg-emerald-900 flex items-center justify-center">
+                    <div class="absolute inset-0 opacity-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/SL_Negombo_asv2020-01_img15_StMary_Church.jpg/250px-SL_Negombo_asv2020-01_img15_StMary_Church.jpg" class="w-full h-full object-cover filter blur-xs" alt="">
+                    </div>
+                    <div class="relative z-10 text-center space-y-2 p-6">
+                        <span class="text-gold-500 text-5xl block"><i class="fa-solid fa-dove"></i></span>
+                        <span class="font-serif text-xl font-bold text-white block">Sanktuarium Maryjne</span>
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block">Duchowe Serce Cejlonu</span>
+                    </div>
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        Cudowne Sanktuarium
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Matka Boża z Madhu</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Mannar, Prowincja Północna</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Mające ponad 400 lat historii leśne sanktuarium przechowuje głęboko czczoną figurę Matki Bożej, pobłogosławioną przez papieży.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Church 3: Kochchikade -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100 bg-emerald-950 flex items-center justify-center">
+                    <div class="absolute inset-0 opacity-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/SL_Galle_Fort_asv2020-01_img24.jpg" class="w-full h-full object-cover filter blur-xs" alt="">
+                    </div>
+                    <div class="relative z-10 text-center space-y-2 p-6">
+                        <span class="text-gold-500 text-5xl block"><i class="fa-solid fa-cross"></i></span>
+                        <span class="font-serif text-xl font-bold text-white block">Sanktuarium św. Antoniego</span>
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block">Miejsce Cudów i Łask</span>
+                    </div>
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        Sanktuarium Narodowe
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Św. Antoni z Kochchikade</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Kochchikade, Kolombo</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Historyczne sanktuarium narodowe odwiedzane przez pielgrzymów wszystkich wiar. Codziennie gromadzą się tu tysiące wiernych przed relikwiami Świętego.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Church 4: Our Lady of Lanka Basilica, Thewatta -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100 bg-emerald-900 flex items-center justify-center">
+                    <div class="absolute inset-0 opacity-30">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/SL_Negombo_asv2020-01_img15_StMary_Church.jpg/250px-SL_Negombo_asv2020-01_img15_StMary_Church.jpg" class="w-full h-full object-cover filter blur-xs" alt="">
+                    </div>
+                    <div class="relative z-10 text-center space-y-2 p-6">
+                        <span class="text-gold-500 text-5xl block"><i class="fa-solid fa-church"></i></span>
+                        <span class="font-serif text-xl font-bold text-white block">Matka Boża z Lanki</span>
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block">Bazylika Narodowa Cejlonu</span>
+                    </div>
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        Bazylika Narodowa
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Bazylika Thewatta</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Ragama, Prowincja Zachodnia</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Zbudowana jako ślubowanie o ochronę podczas II Wojny Światowej, ta wspaniała narodowa bazylika łączy rdzenną architekturę z pięknym otoczeniem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Church 5: Pallakandal Shrine, Wilpattu -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100 bg-emerald-950 flex items-center justify-center">
+                    <div class="absolute inset-0 opacity-20">
+                        <img src="https://images.squarespace-cdn.com/content/v1/5a4188e76f4ca304bb0e99ab/1553073969634-50BM22L43UHR5SBOM9PD/DSC05895.jpg" class="w-full h-full object-cover filter blur-xs" alt="">
+                    </div>
+                    <div class="relative z-10 text-center space-y-2 p-6">
+                        <span class="text-gold-500 text-5xl block"><i class="fa-solid fa-tree-city"></i></span>
+                        <span class="font-serif text-xl font-bold text-white block">Św. Antoni Pallakandal</span>
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block">Duchowy Klejnot Dżungli</span>
+                    </div>
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        Leśne Sanktuarium
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Sanktuarium Pallakandal</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Park Narodowy Wilpattu</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Ukryte głęboko w sercu Parku Narodowego Wilpattu, to odległe, 300-letnie sanktuarium jest świętą oazą, gdzie harmonia natury spotyka się z wiarą.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Church 6: Montefano Monastery, Kandy (With Church Photo) -->
+            <div class="bg-white border border-sand-200 rounded-3xl overflow-hidden shadow-md flex flex-col card-scale">
+                <div class="h-64 overflow-hidden relative border-b border-sand-100 bg-emerald-900 flex items-center justify-center">
+                    <div class="absolute inset-0 opacity-20">
+                        <!-- Used the church photo as previously updated -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/St_Lucia%27s_Cathedral_Colombo.jpg/640px-St_Lucia%27s_Cathedral_Colombo.jpg" class="w-full h-full object-cover filter blur-xs" alt="Kościół">
+                    </div>
+                    <div class="relative z-10 text-center space-y-2 p-6">
+                        <span class="text-gold-500 text-5xl block"><i class="fa-solid fa-bell"></i></span>
+                        <span class="font-serif text-xl font-bold text-white block">Benedyktyni z Montefano</span>
+                        <span class="text-xs text-gold-400 font-semibold uppercase tracking-wider block">Górska Kontemplacja</span>
+                    </div>
+                    <div class="absolute top-4 left-4 bg-emerald-900 text-gold-500 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full border border-gold-500/20 shadow">
+                        Tereny Klasztorne
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col justify-between space-y-4">
+                    <div class="space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-emerald-900">Klasztor Montefano</h3>
+                        <p class="text-xs text-gold-600 font-semibold"><i class="fa-solid fa-map-pin mr-1"></i> Wzgórza Kandy</p>
+                        <p class="text-sm text-emerald-800/80 leading-relaxed">
+                            Górujący nad szczytami Kandy klasztor Benedyktynów oferuje podróżnym cichą górską ucieczkę na spokojną refleksję i modlitwę.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE 10-DAY ITINERARY -->
+    <section id="itinerary" class="bg-emerald-900 text-white py-24 relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 w-80 h-80 bg-gold-500/5 rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-10 right-0 w-96 h-96 bg-emerald-800/50 rounded-full pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-gold-500 font-bold uppercase text-xs tracking-widest block">Krok po Kroku</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold">Klasyczny Plan 10-Dniowy</h2>
+                <div class="h-1 w-20 bg-gold-500 mx-auto rounded-full"></div>
+                <p class="text-sand-100/80 leading-relaxed text-base">
+                    Klikaj na poszczególne dni, aby odkryć idealnie zbalansowaną podróż łączącą święte sanktuaria, nieokiełznaną naturę i najlepsze obiekty dziedzictwa UNESCO.
+                </p>
+            </div>
+
+            <!-- ITINERARY TIMELINE BUTTONS -->
+            <div class="flex flex-wrap justify-center gap-2 md:gap-3 mb-12 relative z-10">
+                <button onclick="switchDay(1)" id="tab-1" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-gold-500 text-emerald-900 shadow-md">DZIEŃ 1</button>
+                <button onclick="switchDay(2)" id="tab-2" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 2</button>
+                <button onclick="switchDay(3)" id="tab-3" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 3</button>
+                <button onclick="switchDay(4)" id="tab-4" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 4</button>
+                <button onclick="switchDay(5)" id="tab-5" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 5</button>
+                <button onclick="switchDay(6)" id="tab-6" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 6</button>
+                <button onclick="switchDay(7)" id="tab-7" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 7</button>
+                <button onclick="switchDay(8)" id="tab-8" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DZIEŃ 8</button>
+                <button onclick="switchDay(9)" id="tab-9" class="itinerary-tab px-4 py-2 rounded-xl text-xs md:text-sm font-bold tracking-wider transition bg-emerald-850 hover:bg-emerald-800 text-white shadow-sm">DNI 9-10</button>
+            </div>
+
+            <!-- DAY BY DAY CONTENTS -->
+            <div class="bg-emerald-850 border border-gold-500/20 rounded-3xl p-8 md:p-12 shadow-2xl relative z-10">
+                
+                <!-- DAY 1 -->
+                <div id="day-content-1" class="itinerary-content space-y-8 animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-plane-arrival"></i>
+                                <span>Dzień 1: Przylot do "Małego Rzymu"</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Witamy w Negombo</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Przylot na lotnisko w Kolombo i krótki transfer do pobliskiego nadmorskiego miasta Negombo. Zrelaksuj się przy kojącym szumie Oceanu Indyjskiego. Znane jako "Mały Rzym", Negombo wita Cię pięknymi kościołami i serdecznością mieszkańców wybrzeża.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-church"></i></span>
+                                    <span><strong>Akcent Duchowy:</strong> Odwiedź wspaniałą Katedrę św. Marii i podziwiaj jej kolorowe malowidła.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-water"></i></span>
+                                    <span><strong>Atrakcje:</strong> Piaszczyste plaże, widoki na lagunę i tradycyjne drewniane łodzie rybackie.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/SL_Negombo_asv2020-01_img15_StMary_Church.jpg/250px-SL_Negombo_asv2020-01_img15_StMary_Church.jpg" 
+                                 class="w-full h-full object-cover" alt="Kościół św. Marii w Negombo">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 2 -->
+                <div id="day-content-2" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-dove"></i>
+                                <span>Dzień 2: Głęboka Duchowa Pobożność</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Sanktuarium Matki Bożej z Madhu</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Udaj się na północ, do spokojnych suchych lasów dystryktu Mannar, aby oddać hołd w najświętszym katolickim sanktuarium na wyspie. To historyczne miejsce, błogosławione przez wielu papieży, jednoczy naród w modlitwie.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-heart"></i></span>
+                                    <span><strong>Akcent Duchowy:</strong> Dołącz do lokalnych pielgrzymów w cichej modlitwie przed Cudowną Figurą.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-tree"></i></span>
+                                    <span><strong>Natura:</strong> Spokojne północne lasy i wspaniała architektura wtapiająca się w otoczenie.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 bg-emerald-950 flex items-center justify-center shadow-lg">
+                            <div class="text-center p-6 space-y-3">
+                                <span class="text-gold-500 text-6xl"><i class="fa-solid fa-cross"></i></span>
+                                <h4 class="font-serif text-xl font-bold">Sanktuarium w Madhu</h4>
+                                <p class="text-xs text-sand-100/70">Wielki symbol wiary i nadziei na północy Sri Lanki.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 3 -->
+                <div id="day-content-3" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-mountain"></i>
+                                <span>Dzień 3: Pałac w Chmurach</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Lwia Skała Sigiriya</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Wespnij się na zapierającą dech w piersiach Skalną Fortecę Sigiriya (UNESCO) — starożytną twierdzę królewską zbudowaną na masywnym skalnym filarze. Podziwiaj starożytne ogrody wodne i kolorowe freski z V wieku.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-monument"></i></span>
+                                    <span><strong>Perła UNESCO:</strong> Spektakularna cytadela pałacowa górująca wysoko nad dżunglą.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-route"></i></span>
+                                    <span><strong>Atrakcja:</strong> Spacer i tradycyjny obiad podany w glinianych naczyniach w lokalnej wiosce.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg">
+                            <img src="https://mwtours.com.au/wp-content/uploads/2022/06/Sigiriya-Rock-Sri-Lanka.jpg" 
+                                 class="w-full h-full object-cover" alt="Skała Sigiriya"
+                                 onerror="this.src='https://placehold.co/600x400/022c22/ffffff?text=Skała+Sigiriya'">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 4 -->
+                <div id="day-content-4" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-gopuram"></i>
+                                <span>Dzień 4: Starożytna Sztuka i Egzotyczne Przyprawy</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Świątynia w Skale w Dambulli</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Poznaj jaskinie Dambulli (UNESCO). Ta potężna świątynia skalna składa się z pięciu komnat wypełnionych starożytnymi rzeźbami i nieskazitelną sztuką naskalną sprzed ponad 2000 lat.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-scroll"></i></span>
+                                    <span><strong>Historia:</strong> Wydrążone jako bezpieczne schronienie przez starożytnego króla Walagambę.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-leaf"></i></span>
+                                    <span><strong>Natura:</strong> Wizyta w bujnym ogrodzie przypraw, by zobaczyć jak rosną cynamon, kardamon i wanilia.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 bg-emerald-950 flex items-center justify-center shadow-lg">
+                            <div class="text-center p-6 space-y-3">
+                                <span class="text-gold-500 text-6xl"><i class="fa-solid fa-archway"></i></span>
+                                <h4 class="font-serif text-xl font-bold">Jaskinie w Dambulli</h4>
+                                <p class="text-xs text-sand-100/70">Zapierający dech w piersiach skarbiec starożytnego malarstwa.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 5 -->
+                <div id="day-content-5" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-vihara"></i>
+                                <span>Dzień 5: Królewska Stolica i Górski Wdzięk</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Pałac Królewski w Kandy i św. Antoni</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Udaj się wyżej, w malownicze wzgórza Kandy. Zobacz tereny dawnego pałacu królewskiego i Świątynię Zęba (UNESCO). Następnie odwiedź piękną Katedrę św. Antoniego, będącą latarnią wiary pośród gór.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-cross"></i></span>
+                                    <span><strong>Akcent Duchowy:</strong> Spędź chwilę na refleksji w historycznej Katedrze św. Antoniego.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-tree"></i></span>
+                                    <span><strong>Botanika:</strong> Spacer po Królewskich Ogrodach Peradeniya, pełnych orchidei i olbrzymich drzew.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 bg-emerald-950 flex items-center justify-center shadow-lg">
+                            <div class="text-center p-6 space-y-3">
+                                <span class="text-gold-500 text-6xl"><i class="fa-solid fa-crown"></i></span>
+                                <h4 class="font-serif text-xl font-bold">Królewskie Kandy</h4>
+                                <p class="text-xs text-sand-100/70">Wspaniała stolica otoczona górami i poranną mgłą.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 6 -->
+                <div id="day-content-6" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-train"></i>
+                                <span>Dzień 6: Herbata, Wodospady i Alpejskie Wzgórza</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Malowniczy Pociąg i Nuwara Eliya</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Wjedź w górę, w rześkie powietrze Nuwara Eliya. Wybierz się w podróż malowniczą koleją górską. Nuwara Eliya, znana jako "Mała Anglia", zachwyca odwiedzających kolonialnymi ogrodami i chłodną bryzą.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-mug-hot"></i></span>
+                                    <span><strong>Cejlońska Herbata:</strong> Prywatne oprowadzanie i degustacja w zabytkowej fabryce herbaty.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-building"></i></span>
+                                    <span><strong>Dziedzictwo:</strong> Zobacz słynną pocztę z czerwonej cegły i klasyczną angielską architekturę.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg">
+                            <img src="https://theportuguesetraveler.com/wp-content/uploads/2024/11/nine-arches-bridge-train-sri-lanka-53.jpg.webp" 
+                                 class="w-full h-full object-cover" alt="Niebieski Pociąg Sri Lanka">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 7 -->
+                <div id="day-content-7" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-paw"></i>
+                                <span>Dzień 7: Dzika Natura</span>
+                            </div>
+                            <!-- Updated to Yala National Park -->
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Prywatne Safari - Park Narodowy Yala</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Zjedź z gór na równiny i wybierz się do Parku Narodowego Yala. Wskocz do jeepa 4x4 na prywatne safari. Spotkaj zjawiskowe słonie, pawie, bawoły wodne, a przy odrobinie szczęścia – majestatycznego lamparta, z których ten park słynie.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-heart"></i></span>
+                                    <span><strong>Dzikie Zwierzęta:</strong> Etyczna obserwacja dzikich zwierząt w ich naturalnym środowisku.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-camera"></i></span>
+                                    <span><strong>Krajobraz:</strong> Rozległe równiny i potężne starożytne jeziora skąpane w słońcu.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg">
+                            <img src="https://images.squarespace-cdn.com/content/v1/5a4188e76f4ca304bb0e99ab/1553073969634-50BM22L43UHR5SBOM9PD/DSC05895.jpg" 
+                                 class="w-full h-full object-cover" alt="Safari na Sri Lance">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAY 8 -->
+                <div id="day-content-8" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <span>Dzień 8: Nadmorski Fort i Kolonialna Wiara</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Kolonialny Fort Galle</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Przejedź wzdłuż wybrzeża do wielkiego Fortu Galle (UNESCO). Odkryj ufortyfikowane miasto zbudowane przez Portugalczyków i Holendrów. Spaceruj po brukowanych uliczkach i przy starożytnych kamiennych murach.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-church"></i></span>
+                                    <span><strong>Akcent Duchowy:</strong> Odwiedź historyczną Katedrę św. Marii oraz Holenderski Kościół Reformowany.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-umbrella-beach"></i></span>
+                                    <span><strong>Krajobraz:</strong> Fale rozbijające się o potężne wały obronne i historyczne uliczki pełne butików.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 shadow-lg">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/SL_Galle_Fort_asv2020-01_img24.jpg" 
+                                 class="w-full h-full object-cover" alt="Fort Galle"
+                                 onerror="this.src='https://placehold.co/800x600/0f766e/ffffff?text=Galle+Fort'">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAYS 9-10 -->
+                <div id="day-content-9" class="itinerary-content space-y-8 hidden animate-fade-in">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-6">
+                            <div class="inline-flex items-center space-x-2 bg-gold-500/10 text-gold-400 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                                <i class="fa-solid fa-umbrella-beach"></i>
+                                <span>Dni 9-10: Rejs po Namorzynach i Pożegnanie z Wybrzeżem</span>
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl font-bold">Rzeka Madu i Złote Wybrzeża</h3>
+                            <p class="text-sand-100/80 leading-relaxed text-sm md:text-base">
+                                Wybierz się w piękny rejs łodzią wzdłuż rzeki Madu, płynąc przez gęste lasy namorzynowe. Spędź swoje ostatnie chwile na dziewiczych plażach Bentoty, ciesząc się łagodną oceaniczną bryzą przed wylotem.
+                            </p>
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-circle-check"></i></span>
+                                    <span><strong>Dzień 9:</strong> Uroczysta kolacja na plaży pod gwiazdami, gdy słońce znika za horyzontem.</span>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm">
+                                    <span class="text-gold-500 mt-1"><i class="fa-solid fa-plane-departure"></i></span>
+                                    <span><strong>Dzień 10:</strong> Uroczysta Msza w Kolombo, ostatnie zakupy pamiątek i transfer na lotnisko.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="h-80 rounded-2xl overflow-hidden border border-gold-500/20 bg-emerald-950 flex items-center justify-center shadow-lg">
+                            <div class="text-center p-6 space-y-3">
+                                <span class="text-gold-500 text-6xl"><i class="fa-solid fa-face-smile-beam"></i></span>
+                                <h4 class="font-serif text-xl font-bold">Cenne Wspomnienia</h4>
+                                <p class="text-xs text-sand-100/70">Wrócisz do domu ze spokojną duszą, wspaniałymi zdjęciami i pięknymi wspomnieniami.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION (OUTRO) -->
+    <section class="bg-sand-100 py-24 text-center px-6 border-t border-sand-200">
+        <div class="max-w-3xl mx-auto space-y-8">
+            <span class="text-gold-600 font-bold uppercase text-xs tracking-widest block">Twoja Kolejna Wielka Przygoda</span>
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-emerald-900 leading-tight">
+                Gotowy na doświadczenie magii starożytnego Cejlonu?
+            </h2>
+            <p class="text-emerald-800/80 leading-relaxed text-base md:text-lg font-light">
+                Bez względu na to, czy szukasz duchowego pocieszenia w cichych sanktuariach, bliskich spotkań na dzikich safari, czy ponadczasowej świetności obiektów UNESCO — Sri Lanka oferuje podróż, która porusza duszę jak żadne inne miejsce na ziemi.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#itinerary" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-600 text-emerald-900 font-bold px-8 py-4 rounded-xl shadow-lg transition tracking-wide text-center">
+                    ZOBACZ INTERAKTYWNY PLAN
+                </a>
+                <a href="#unesco" class="w-full sm:w-auto border border-emerald-900/30 hover:bg-emerald-900/5 text-emerald-900 font-bold px-8 py-4 rounded-xl transition tracking-wide text-center">
+                    ODKRYJ PERŁY UNESCO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-emerald-900 text-white border-t border-gold-500/20 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+            <div class="space-y-1">
+                <div class="flex items-center justify-center md:justify-start space-x-3">
+                    <span class="text-gold-500 text-xl"><i class="fa-solid fa-compass"></i></span>
+                    <span class="font-serif font-bold text-lg tracking-wide">CUDA <span class="text-gold-500">CEJLONU</span></span>
+                </div>
+                <p class="text-xs text-sand-100/60 font-light">&copy; 2026 Przewodnik po Sri Lance. Wszelkie prawa zastrzeżone.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 font-medium text-xs text-sand-100/75 uppercase tracking-wider">
+                <a href="#metrics" class="hover:text-gold-500 transition">W Liczbach</a>
+                <a href="#culture" class="hover:text-gold-500 transition">Flaga i Języki</a>
+                <a href="#religions" class="hover:text-gold-500 transition">Religie</a>
+                <a href="#diversity" class="hover:text-gold-500 transition">Natura</a>
+                <a href="#unesco" class="hover:text-gold-500 transition">UNESCO</a>
+                <a href="#churches" class="hover:text-gold-500 transition">Sanktuaria</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SWITCHER SCRIPT -->
+    <script>
+        function switchDay(dayNum) {
+            // Ukryj wszystkie sekcje z zawartością dni
+            document.querySelectorAll('.itinerary-content').forEach(block => {
+                block.classList.add('hidden');
+                block.classList.remove('animate-fade-in');
+            });
+            
+            // Przywróć wszystkie przyciski do stylu nieaktywnego
+            document.querySelectorAll('.itinerary-tab').forEach(tab => {
+                tab.classList.remove('bg-gold-500', 'text-emerald-900');
+                tab.classList.add('bg-emerald-850', 'text-white', 'hover:bg-emerald-800');
+            });
+
+            // Pokaż wybraną sekcję dnia
+            const activeBlock = document.getElementById(`day-content-${dayNum}`);
+            if (activeBlock) {
+                activeBlock.classList.remove('hidden');
+                // Małe opóźnienie dla animacji, aby klasa załapała zmianę z hidden
+                setTimeout(() => {
+                    activeBlock.classList.add('animate-fade-in');
+                }, 10);
+            }
+
+            // Zastosuj styl aktywny do klikniętego przycisku
+            const activeTab = document.getElementById(`tab-${dayNum}`);
+            if (activeTab) {
+                activeTab.classList.remove('bg-emerald-850', 'text-white', 'hover:bg-emerald-800');
+                activeTab.classList.add('bg-gold-500', 'text-emerald-900');
+            }
+        }
+    </script>
+    
+    <!-- Animacje w CSS zdefiniowane przez Tailwind dla łagodnego pojawiania się (dodane by ożywić interfejs po polsku) -->
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+</body>
+</html>
